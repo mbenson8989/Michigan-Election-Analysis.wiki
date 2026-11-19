@@ -3,9 +3,32 @@
 > **Caveats:** Michigan has **no party registration**; the Democratic "registration share" is a stand-in, the **August 2024 Democratic primary share** per county. **All 2026 numbers are UNOFFICIAL** (uncertified as of Nov 2026), and **27 counties (including Wayne, Oakland, Washtenaw) use NBC News county estimates** scaled to the official statewide total. Ottawa uses its county canvass. Muskegon, Ogemaw and Wexford carry data-quality flags. Model residuals are not by themselves evidence of fraud.
 
 ## Formula
-- G = (Democratic governor votes / total ballots cast) - D, where D = August 2024 Democratic primary share (stand-in for registration).
+- G = (Democratic governor votes / total ballots cast) - D, where D = Democratic % of major-party votes in the August 2024 U.S. Senate primary (stand-in for registration).
 - delta-G = G(2026) - G(2022). Because D is the same number in both years, delta-G equals the plain 2022-to-2026 Democratic share change.
 - Forward surplus fit, least squares across all 83 counties: `S = m × (D/100) + b`.
+
+## Final fitted equation (Michigan)
+
+Michigan has no party registration, so the equation runs on the **Democratic governor share of total ballots cast**, compared year over year (2022 vs 2026), against a fixed stand-in D.
+
+- **S** = Democratic governor votes ÷ total ballots cast (in %) − D, in percentage points
+- **D** = county Democratic % of major-party votes in the **August 2024 U.S. Senate primary** (one fixed value per county, used for both years)
+
+**2022 (all 83 counties):**
+
+```
+S = -42.40 × (D/100) + 21.57
+```
+
+**2026 (all 83 counties, unofficial 2026 results):**
+
+```
+S = -37.79 × (D/100) + 18.81
+```
+
+Fit quality: R² 0.69 (2022) and 0.61 (2026); residual SD 4.12 and 4.42 points; RMSE 4.07 and 4.36.
+
+Because D is the same number in both years, the year-over-year change is simply delta-G = S(2026) − S(2022) = Democratic share of ballots 2026 − Democratic share of ballots 2022 (statewide 54.01% to 53.95%; county median −1.16 points).
 
 ## Fitted constants (D = Aug 2024 primary share)
 | Year | m (SE) [95% CI] | b (SE) [95% CI] | R² | Residual SD |
