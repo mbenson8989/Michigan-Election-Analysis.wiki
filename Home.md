@@ -4,7 +4,7 @@ County-level analysis of all 83 Michigan counties, governor 2022 vs 2026, with p
 
 > **Caveats:** Michigan has **no party registration**; the Democratic "registration share" is a stand-in, the **August 2024 Democratic primary share** per county. **All 2026 numbers are UNOFFICIAL** (uncertified as of Nov 2026), and **27 counties (including Wayne, Oakland, Washtenaw) use NBC News county estimates** scaled to the official statewide total. Ottawa uses its county canvass. Muskegon, Ogemaw and Wexford carry data-quality flags. Model residuals are not by themselves evidence of fraud.
 
-## Pages
+## Contents
 - [[Reverse-Math]]: the original reverse-factoring step, and why it is unnecessary for Michigan
 - [[Locked-Michigan-Formula]]: the forward surplus equation and Michigan's fitted constants
 - [[Floor-and-Ceiling]]: floor (most Republican baseline) and ceiling counties
