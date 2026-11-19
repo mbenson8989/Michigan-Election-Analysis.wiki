@@ -11,7 +11,7 @@ County-level analysis of all 83 Michigan counties, governor 2022 vs 2026, with p
 - [[Graphs]]: every chart
 
 ## Headline findings
-- Fitted surplus constants (S = m*(D/100) + b): 2022 m = -42.40, b = +21.57; 2026 m = -37.79, b = +18.81. These sit far outside the Nebraska/Iowa/Kansas/South Dakota band, mostly because the primary stand-in is not real registration.
+- Fitted surplus constants (`S = m × (D/100) + b`): 2022 m = -42.40, b = +21.57; 2026 m = -37.79, b = +18.81. These sit far outside the Nebraska/Iowa/Kansas/South Dakota band, mostly because the primary stand-in is not real registration.
 - Republican governor votes rose 6.8% statewide (1,960,635 to 2,093,435) and fell in only 6 small Upper Peninsula counties (412 votes total). The Republican-trimming hypothesis does not hold.
 - The +7.5% Democratic gain is concentrated: Wayne produced 38% of it, the top 10 counties 93%. Outside Wayne and Oakland, both parties grew almost equally (D +95,810, R +95,689).
 - No county's 2026 midterm turnout reached its 2024 presidential turnout. No county's 2026 Democratic share matched Harris 2024 within 0.10 points; all ran 1.4 to 9.2 points above.

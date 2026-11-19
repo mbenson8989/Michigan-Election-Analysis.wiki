@@ -10,7 +10,7 @@ Per Morissa's instruction, the reverse step is **unnecessary** and has been drop
 
 Supporting result from the first run: the expected-loss term did nothing in Michigan. A change in the primary share predicted almost no change in the general-election share (slope 0.02, p = 0.68). Residuals from one cycle barely predicted the other (r = 0.15), and Wayne flipped from +2.07 points (governor) to -3.38 points (president), which is not a fixed pattern.
 
-## Regional constants from the first run (governor 2022 to 2026, president 2020 to 2024 in brackets)
+## Regional constants from the first run (governor 2022 to 2026; president 2020 to 2024)
 | Region | Governor | President |
 |---|---|---|
 | Metro Detroit | -1.95 | -2.50 |
