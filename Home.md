@@ -9,6 +9,7 @@ County-level analysis of all 83 Michigan counties, governor 2022 vs 2026, with p
 - [[Locked-Michigan-Formula]]: the forward surplus equation and Michigan's fitted constants
 - [[Floor-and-Ceiling]]: floor (most Republican baseline) and ceiling counties
 - [[Graphs]]: every chart
+- [[Michigan-County-PDF-Information|Michigan County PDF Information]]: 83-county data PDF (registration stand-in, votes, and ballots, 2022 vs 2026)
 
 ## Headline findings
 - Fitted surplus constants (`S = m × (D/100) + b`): 2022 m = -42.40, b = +21.57; 2026 m = -37.79, b = +18.81. These sit far outside the Nebraska/Iowa/Kansas/South Dakota band, mostly because the primary stand-in is not real registration.
